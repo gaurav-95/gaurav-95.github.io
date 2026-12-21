@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.gourab.asliindiadrive",
+    "sha256_cert_fingerprints": ["E8:99:EB:06:7B:0A:0D:38:6A:85:CC:0C:DF:5D:EB:53:02:FE:6A:FE:17:FB:F9:70:F5:9B:13:4A:46:A9:E0:D0"]
+  }
+}]

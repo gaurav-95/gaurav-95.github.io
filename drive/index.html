@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Race my ghost | Asli India Drive</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121425;color:#fff;font:18px/1.5 system-ui,sans-serif;display:grid;min-height:100svh;place-items:center}main{max-width:28rem;padding:2rem;text-align:center}img{width:88px;border-radius:22px}h1{line-height:1.1;margin:.45em 0}b{display:block;margin-top:1rem;letter-spacing:.14em;color:#ffc342;font-size:.85em}p{color:#c7cedc}a{color:white}#play{display:block;color:#121425;background:#ffc342;font-weight:750;padding:.85rem;border-radius:.85rem;text-decoration:none;margin:2rem 0 1rem}#play[hidden]{display:none}
+</style>
+<main>
+<img src="/icon.png" alt="">
+<b>ASLI INDIA DRIVE</b>
+<h1>Beat my ghost</h1>
+<p id="hint">Open the original link from your friend to load their run.</p>
+<a id="play" hidden>Race in Asli India Drive</a>
+<a href="https://play.google.com/store/apps/details?id=com.gourab.asliindiadrive">Get the game on Google Play</a>
+</main>
+<script>
+const code = new URLSearchParams(location.search).get("g");
+if (code && /^[A-Za-z0-9]{16}$/.test(code)) {
+  const play = document.getElementById("play");
+  play.href = "asliindiadrive://ghost/" + code;
+  play.hidden = false;
+  document.getElementById("hint").textContent = "Race the same stretch against your friend’s recorded car. After installing the game, reopen this link.";
+}
+</script>
+</html>
