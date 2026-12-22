@@ -4,90 +4,220 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asli India Drive Privacy Policy</title>
-<meta name="description" content="Privacy policy for the Android game Asli India Drive.">
+<meta name="description" content="Privacy policy for the Android game Asli India Drive: what the game sends, who gets it, and how to stop or delete it.">
+<meta name="theme-color" content="#0f1113">
+<link rel="icon" href="../icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap">
 <style>
-:root{--ground:#0f1113;--panel:#17191c;--ink:#f2f0e6;--muted:#9aa0a6;--accent:#ffc233;--rule:rgba(242,240,230,.14);color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ground);color:var(--ink);font:18px/1.65 Mukta,system-ui,-apple-system,"Segoe UI",sans-serif;padding-inline:16px;padding-block:40px 64px;-webkit-font-smoothing:antialiased}
-main{max-width:68ch;margin:0 auto}
-header{border-top:2px solid var(--accent);padding-top:22px;margin-bottom:32px}
-h1{font:800 clamp(30px,5.4vw,44px)/1.1 Mukta,sans-serif;margin:0 0 8px;text-wrap:balance}
-.updated{color:var(--muted);margin:0;font-size:15px}
-h2{font:800 14px/1.2 Mukta,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
-p,ul{margin:0 0 14px;color:#d8cfbc}
-ul{padding-left:22px}
-li{margin-bottom:6px}
-strong,b{color:var(--ink)}
+:root{--ground:#0f1113;--panel:#17191c;--ink:#f2f0e6;--text:#d8cfbc;--muted:#a5abb1;--accent:#ffc233;--rule:rgba(242,240,230,.14);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--ground);color:var(--text);font:17px/1.65 Mukta,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-underline-offset:3px}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.email{font-weight:600;user-select:all;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+b{color:var(--ink);font-weight:600}
+p,ul{margin:0 0 16px}
+ul{padding-left:20px}
+li{margin-bottom:8px}
+li::marker{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:max(16px,4vw)}
+
+/* The game's own street at dusk behind the title */
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:min(62svh,520px);display:flex;flex-direction:column;justify-content:space-between}
+.hero img.street{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:brightness(1.35);z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,#0f1113 0%,rgba(15,17,19,.8) 24%,rgba(15,17,19,0) 62%)}
+.hero .wrap{width:100%}
+.home{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin-top:18px;color:var(--ink);font-weight:700;text-decoration:none}
+.home img{width:40px;height:40px;border-radius:9px}
+.home:hover{color:var(--accent)}
+h1{font:800 clamp(40px,7vw,68px)/1 Mukta,sans-serif;color:var(--accent);margin:0 0 10px;text-shadow:0 3px 18px rgba(0,0,0,.5)}
+.sub{margin:0 0 30px;color:var(--ink);max-width:56ch}
+.sub span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+
+/* The short version */
+.short{display:grid;gap:0 40px;padding:26px 0 34px;margin:0;list-style:none}
+@media(min-width:760px){.short{grid-template-columns:repeat(2,1fr)}}
+.short li{margin:0;padding:16px 0;border-top:1px solid var(--rule)}
+.short b{display:block;font:700 20px/1.3 Mukta,sans-serif;margin-bottom:2px}
+
+nav{position:sticky;top:0;z-index:2;background:rgba(15,17,19,.96);border-block:1px solid var(--rule)}
+nav .wrap{display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;display:flex;align-items:center;min-height:48px;color:var(--text);font-weight:600;font-size:16px;text-decoration:none}
+nav a:hover{color:var(--accent)}
+
+section{padding-block:40px 28px;border-bottom:1px solid var(--rule)}
+h2{font:800 clamp(25px,3vw,32px)/1.15 Mukta,sans-serif;color:var(--ink);margin:0 0 14px;text-wrap:balance}
+h2 small{display:block;font:600 15px/1.4 Mukta,sans-serif;color:var(--muted);margin-top:6px}
+section .body{max-width:66ch}
+section .body>:last-child{margin-bottom:12px}
+@media(min-width:900px){section .wrap{display:grid;grid-template-columns:300px minmax(0,1fr);gap:48px}}
+.choice{background:var(--panel);border-radius:8px;padding:18px 20px 10px;margin-top:20px}
+.choice p:first-child{color:var(--ink);font-weight:700;margin-bottom:8px}
+
+footer{padding-block:30px 56px;color:var(--muted);font-size:16px}
+.email{color:var(--ink);font-weight:600;user-select:all;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:#fff;color:#000}nav,.hero img.street,.hero::after{display:none}h1,h2,b,a,.sub,.email{color:#000}}
 </style>
-<link rel="icon" href="../icon.png">
 </head>
 <body>
-<main>
-<header>
-<h1>Asli India Drive: Privacy Policy</h1>
-<p class="updated">Last updated: 1 December 2026</p>
+
+<header class="hero">
+  <img class="street" src="../media/hero.jpg" alt="">
+  <div class="wrap"><a class="home" href="../"><img src="../icon.png" alt="">Asli India Drive</a></div>
+  <div class="wrap">
+    <h1>Privacy policy</h1>
+    <p class="sub">What the game and the services inside it collect, and why. Asli India Drive ("the game") is an Android game made by Gourab Hazra ("we").<span>Last updated: 22 December 2026</span></p>
+  </div>
 </header>
 
-<p>Asli India Drive ("the game") is an Android game made by Gourab Hazra ("we"). This policy explains what information the game and the services inside it collect, and why.</p>
-
-<h2>What we collect</h2>
-<p><strong>We do not collect personal information ourselves.</strong> The game has no account, no sign-in and no chat. Apart from RACE mode's leaderboards and anonymous usage statistics (both below), we run no servers that receive your data.</p>
-<p>Your progress (your Kamai balance, cars, upgrades, records and settings) is stored <strong>on your device</strong>. If Android's backup to your Google Account is switched on, Android includes this small game file in that backup, so it comes back when you reinstall the game or move to a new phone. That backup is made by Android and Google under your Google Account; it never reaches us. If backup is off, uninstalling the game or clearing its data deletes your progress.</p>
-
-<h2>Advertising (Google AdMob)</h2>
-<p>The game is free and shows full-screen ads between journeys, using Google AdMob. To show and measure ads, Google may collect and process:</p>
-<ul>
-<li>your device's advertising ID</li>
-<li>your IP address and the approximate location derived from it</li>
-<li>device and app information, such as model, operating system version and app version</li>
-<li>how you interact with ads, such as views and taps</li>
+<main>
+<div class="wrap">
+<ul class="short" aria-label="The short version">
+  <li><b>No account with us</b>The game never asks for your real name, email or phone number.</li>
+  <li><b>Your progress stays yours</b>It is kept on your phone and, if you use them, in your own Google backup and Play Games.</li>
+  <li><b>Ads come from Google AdMob</b>Google uses your advertising ID and other data to show them. You can opt out of personalisation.</li>
+  <li><b>We never sell your data</b>Usage statistics carry no name or account. We use them to fix the game and check our own ads.</li>
 </ul>
-<p>Google collects and uses this data under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
-<p><strong>Your choices:</strong></p>
-<ul>
-<li>If you are in the European Economic Area, the United Kingdom or Switzerland, the game asks for your consent before any personalised ads are shown. You can change that choice at any time in <strong>Settings → Privacy → Ad privacy choices</strong>.</li>
-<li>You can reset or delete your advertising ID, or opt out of ad personalisation, in your Android settings under <strong>Google → Ads</strong>.</li>
-<li>A one-time <strong>Remove Ads</strong> purchase turns ads off permanently.</li>
-</ul>
+</div>
 
-<h2>Usage statistics (Google Analytics for Firebase)</h2>
-<p>To find out what makes the game hard to enjoy (where players stop, which runs end early, which phones struggle) and fix it, the game sends anonymous usage statistics to Google Analytics for Firebase, a service run by Google. These are:</p>
-<ul>
-<li>game events: the screen you are on, when a run starts and ends, how it ended (for example, out of fuel), its distance and duration, the mode and car, levels reached;</li>
-<li>how smoothly the game ran: frames per second and the graphics level;</li>
-<li>device and app information: phone model, memory size, graphics chip, operating system and app version, language, and an approximate country from your IP address;</li>
-<li>an app-instance ID that Firebase creates on your phone (not your name, email, phone number or Google account). It is reset when you uninstall the game or clear its data.</li>
-</ul>
-<p>We see these only as totals and trends, never as a profile of you, and we do not sell them. Google keeps the statistics for up to 14 months and handles them under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. To stop them, uninstall the game or clear its data; to ask about them, write to the address below.</p>
+<nav aria-label="Sections"><div class="wrap">
+  <a href="#collect">What we collect</a>
+  <a href="#progress">Saved progress</a>
+  <a href="#ads">Ads</a>
+  <a href="#stats">Statistics</a>
+  <a href="#online">Online play</a>
+  <a href="#purchases">Purchases</a>
+  <a href="#contact">Contact</a>
+</div></nav>
 
-<h2>Online racing (RACE mode)</h2>
-<p>RACE lets you race other players' best runs and appear on leaderboards. Only when you open RACE, the game signs in anonymously to <a href="https://unity.com/products/gaming-services">Unity Gaming Services</a> (a service run by Unity Technologies) and sends:</p>
-<ul>
-<li>a random player ID created on your phone (not your name, email, phone number or Google account);</li>
-<li>the racing name you type in (3 to 12 letters, shown to other players on the leaderboard);</li>
-<li>your best run on each course: the time, the car and paint you drove, and where the car was on the road ten times a second, so other players can race it as a "ghost".</li>
-</ul>
-<p>Nothing is sent from the other modes. Your racing name, best times and ghosts are visible to other players. To have them removed, contact us at the address below with your racing name. Unity handles this data under <a href="https://unity.com/legal/privacy-policy">Unity's Privacy Policy</a>.</p>
+<section id="collect"><div class="wrap">
+  <h2>What we collect</h2>
+  <div class="body">
+    <p><b>We do not ask for your real name, email or phone number.</b> The game has no account of its own and no chat. We receive only what is described below: online play (RACE and the State Cup), usage statistics that do not name you, purchase confirmations, and messages you choose to send.</p>
+  </div>
+</div></section>
 
-<h2>Purchases (Google Play)</h2>
-<p>Purchases are processed entirely by Google Play. We never see or store your payment details. We receive only a confirmation of which item was bought, so the game can unlock it and restore it if you reinstall.</p>
+<section id="progress"><div class="wrap">
+  <h2>Saved progress <small>Your phone, Android backup, Google Play Games</small></h2>
+  <div class="body">
+    <p>Your progress (your Kamai balance, cars, upgrades, records and settings) is stored <b>on your device</b>.</p>
+    <p><b>Android backup.</b> If Android's backup to your Google Account is switched on, Android includes this small game file in it, so it comes back when you reinstall the game or move to a new phone. Android and Google make that backup under your Google Account; it never reaches us.</p>
+    <p><b>Google Play Games.</b> Newer versions of the game sign in to Google Play Games through Google Play, if you use it, and keep a copy of the same game file in its Saved Games, under your own Google Account. You can then restore it after reinstalling or on another phone. Google stores the copy under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>; it never reaches us. If you are not signed in to Play Games, nothing is sent.</p>
+    <div class="choice">
+      <p>Your choices</p>
+      <ul>
+        <li>Delete the Play Games copy, or stop the sign-in, in the Google Play Games app's settings.</li>
+        <li>If you use neither Android backup nor Play Games, uninstalling the game or clearing its data deletes your progress.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
 
-<h2>Children</h2>
-<p>The game is not directed at children under 13, and we do not knowingly collect information from them.</p>
+<section id="ads"><div class="wrap">
+  <h2>Advertising <small>Google AdMob</small></h2>
+  <div class="body">
+    <p>The game is free and shows full-screen ads between journeys, and ads you can choose to watch for a reward, using Google AdMob. To show and measure ads, Google may collect and process:</p>
+    <ul>
+      <li>your device's advertising ID</li>
+      <li>your IP address and the approximate location derived from it</li>
+      <li>device and app information, such as model, operating system version and app version</li>
+      <li>how you interact with ads, such as views and taps</li>
+    </ul>
+    <p>Google collects and uses this data under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+    <div class="choice">
+      <p>Your choices</p>
+      <ul>
+        <li>Reset or delete your advertising ID, or opt out of ad personalisation, in your Android settings under <b>Google → Ads</b>.</li>
+        <li>If you are in the European Economic Area, the United Kingdom or Switzerland, the game asks for your consent before any personalised ads are shown. Change that choice at any time in <b>Settings → Privacy → Ad privacy choices</b>.</li>
+        <li>A one-time <b>Remove Ads</b> purchase turns ads off permanently.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
 
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be posted at this address with a new date above.</p>
+<section id="stats"><div class="wrap">
+  <h2>Usage statistics <small>Google Analytics for Firebase</small></h2>
+  <div class="body">
+    <p>To find out what makes the game hard to enjoy (where players stop, which runs end early, which phones struggle) and fix it, the game sends usage statistics to Google Analytics for Firebase, a service run by Google. These are:</p>
+    <ul>
+      <li><b>game events:</b> the screen you are on, when a run starts and ends, how it ended (for example, out of fuel), its distance and duration, the mode and car, the towns and levels you reach, and features you use</li>
+      <li><b>your controls:</b> the steering and gearbox type you picked</li>
+      <li><b>your rating:</b> the stars you tap on the game's own "How is Asli India Drive so far?" card, and the ready-made answer you pick for what to improve, if you use it</li>
+      <li><b>how smoothly the game ran:</b> frames per second and the graphics level</li>
+      <li><b>device and app information:</b> phone model, memory size, graphics chip, operating system and app version, language, and an approximate country from your IP address</li>
+      <li><b>an app-instance ID</b> that Firebase creates on your phone (not your name, email, phone number or Google account). It is reset when you uninstall the game or clear its data.</li>
+    </ul>
+    <p>We also let Google Ads see that a player has started a second run, to learn which of our own ads bring people who enjoy the game.</p>
+    <p>We see these only as totals and trends, never as a profile of you, and we do not sell them. Google deletes single events after 2 months, and data tied to the app-instance ID 14 months after you last play. It handles them under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+    <div class="choice">
+      <p>Your choices</p>
+      <ul>
+        <li>To stop the statistics, uninstall the game or clear its data.</li>
+        <li>To ask about them, write to the address below.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
 
-<h2>Contact</h2>
-<p><a href="../">Asli India Drive home</a></p>
-<p>Questions about this policy: <span class="email">gaurav.hazra1995@gmail.com</span></p>
+<section id="online"><div class="wrap">
+  <h2>Online play <small>RACE and the State Cup, on Unity Gaming Services</small></h2>
+  <div class="body">
+    <p>Online features run on Unity Gaming Services, a service run by Unity Technologies. The game signs in to it anonymously with a random player ID (not your name, email, phone number or Google account).</p>
+    <p><b>RACE</b> lets you race other players' best runs and appear on leaderboards. If you play it, the game sends:</p>
+    <ul>
+      <li>the racing name you type in (3 to 12 letters, numbers or underscores, shown to other players on the leaderboard)</li>
+      <li>your best run on each course: the time, the car and paint you drove, and where the car was on the road in the game ten times a second, so other players can race it as a "ghost"</li>
+    </ul>
+    <p><b>The State Cup</b>, in newer versions of the game, adds up how far players drive for each Indian state every week. After a run in any mode, the game sends:</p>
+    <ul>
+      <li>the state of the number plate chosen in the game (West Bengal until you change it), not the plate's number and not your location</li>
+      <li>the distance and driving time you have added for that state this week</li>
+    </ul>
+    <p>Other players see only each state's total. Your racing name, best times and ghosts in RACE are visible to other players. Unity handles this data under <a href="https://unity.com/legal/privacy-policy">Unity's Privacy Policy</a>.</p>
+    <div class="choice">
+      <p>Your choices</p>
+      <ul>
+        <li>To have your racing name, times and ghosts removed, write to the address below with your racing name.</li>
+        <li>Playing offline sends nothing at the time. State Cup distance from that week is sent when the game is next online.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="share"><div class="wrap">
+  <h2>What you send yourself <small>Feedback and stunt clips</small></h2>
+  <div class="body">
+    <p><b>Feedback.</b> SEND FEEDBACK opens your own email app with a message to us. It adds your phone model, Android version, graphics chip and game version, which you can read and delete before sending. If you send it, we see your email address and use it only to reply.</p>
+    <p><b>Stunt clips.</b> Clips are made on your phone. They go only to the app you pick when you share one.</p>
+  </div>
+</div></section>
+
+<section id="purchases"><div class="wrap">
+  <h2>Purchases <small>Google Play</small></h2>
+  <div class="body">
+    <p>Purchases are processed entirely by Google Play. We never see or store your payment details. We receive only a confirmation of which item was bought, so the game can unlock it and restore it if you reinstall.</p>
+  </div>
+</div></section>
+
+<section id="children"><div class="wrap">
+  <h2>Children</h2>
+  <div class="body">
+    <p>The game is not directed at children under 13, and we do not knowingly collect information from them.</p>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Changes and contact</h2>
+  <div class="body">
+    <p>If this policy changes, the new version will be posted at this address with a new date at the top.</p>
+    <p>Questions about this policy: <span class="email">gaurav.hazra1995@gmail.com</span></p>
+  </div>
+</div></section>
 </main>
 
+<footer><div class="wrap"><a href="../">Asli India Drive home</a></div></footer>
 </body>
 </html>
