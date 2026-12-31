@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soundtrack | Asli India Drive</title>
+<meta name="description" content="The music of Asli India Drive: 43 tracks from the Sundarbans to Darjeeling, before dawn to late night.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Asli India Drive">
+<meta property="og:title" content="Asli India Drive: the soundtrack">
+<meta property="og:description" content="43 tracks from the Sundarbans to Darjeeling, before dawn to late night.">
+<meta property="og:url" content="https://gaurav-95.github.io/music/">
+<meta property="og:image" content="https://gaurav-95.github.io/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--ground:#0f1113;--panel:#17191c;--ink:#f2f0e6;--muted:#9aa0a6;--accent:#ffc233;--rule:rgba(242,240,230,.12);color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-bottom:140px}
+body{margin:0;background:var(--ground);color:var(--ink);font:18px/1.6 Mukta,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body.playing-bar{padding-bottom:calc(124px + env(safe-area-inset-bottom))}
+a{color:var(--accent);text-underline-offset:3px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+img{display:block;max-width:100%}
+svg{display:block;fill:currentColor}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:16px}
+@media (min-width:720px){.wrap{padding-inline:40px}}
+
+.top{position:relative;isolation:isolate;overflow:hidden}
+.top>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.top::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--ground) 0%,rgba(15,17,19,.72) 45%,rgba(15,17,19,.45) 100%),linear-gradient(to right,rgba(11,12,14,.6),rgba(11,12,14,0) 60%)}
+.top .wrap{padding-block:26px clamp(36px,6vw,64px)}
+.home{font-weight:700;color:var(--ink);text-decoration:none}
+.home:hover{color:var(--accent)}
+h1{font:800 clamp(46px,8vw,96px)/.95 Mukta,sans-serif;text-transform:uppercase;color:var(--accent);margin:clamp(72px,14vw,170px) 0 0;text-shadow:0 4px 0 rgba(120,60,0,.55),0 10px 30px rgba(0,0,0,.5)}
+.lede{max-width:54ch;color:#ddd3bf;margin:16px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.go{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#101112;font-weight:800;line-height:1;padding:16px 24px;border-radius:6px}
+.go:hover{background:#ffd062}
+.go:disabled{opacity:.5;cursor:default}
+.cta img{height:62px;width:auto;margin:-9px}
+
+.group{display:grid;gap:18px;padding-block:28px;border-top:1px solid var(--rule)}
+.group .art{position:relative}
+.group .art img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.group h2{font:800 clamp(24px,3vw,32px)/1.1 Mukta,sans-serif;margin:0 0 6px}
+@media (min-width:860px){
+  .group{grid-template-columns:300px 1fr;gap:40px;padding-block:40px;align-items:start}
+  .group .art img{aspect-ratio:1}
+}
+.group ol{list-style:none;margin:0;padding:0}
+.group li+li{border-top:1px solid var(--rule)}
+.track{display:grid;grid-template-columns:28px 1fr auto;gap:4px 14px;align-items:center;width:100%;min-height:56px;padding:8px 10px;text-align:left;border-radius:6px}
+.track:hover{background:var(--panel)}
+.track .icon{color:var(--muted)}
+.track:hover .icon{color:var(--accent)}
+.track b{display:block;font-weight:600;line-height:1.25}
+.track small{display:block;color:var(--muted);font-size:15px;line-height:1.3}
+.track time{color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums}
+.track[aria-current=true]{background:var(--panel)}
+.track[aria-current=true] b,.track[aria-current=true] .icon{color:var(--accent)}
+
+.bar{position:fixed;inset:auto 0 0;z-index:5;background:#17191c;border-top:1px solid var(--rule);box-shadow:0 -12px 30px rgba(0,0,0,.45);padding-bottom:env(safe-area-inset-bottom)}
+.bar .wrap{display:grid;grid-template:"now keys" auto "seek seek" auto/minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding-block:10px}
+.now{grid-area:now;display:flex;gap:12px;align-items:center;min-width:0}
+.now img{width:52px;height:52px;object-fit:cover;border-radius:4px;flex:none}
+.now div{min-width:0}
+.now b,.now span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.now span{color:var(--muted);font-size:15px}
+.now .bad{color:#ff9b7a}
+.keys{grid-area:keys;display:flex;align-items:center;gap:2px}
+.keys button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+.keys button:hover{color:var(--accent)}
+.keys #play{background:var(--accent);color:#101112}
+.keys #play:hover{background:#ffd062;color:#101112}
+.keys #shuffle{color:var(--muted)}
+.keys #shuffle[aria-pressed=true]{color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.seek{grid-area:seek;display:grid;grid-template-columns:44px 1fr 44px;gap:10px;align-items:center;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.seek span:last-child{text-align:right}
+.seek input{width:100%;height:28px;margin:0;accent-color:var(--accent);cursor:pointer}
+@media (max-width:420px){.now img{display:none}.keys button{width:42px}}
+@media (min-width:860px){.bar .wrap{grid-template:"now keys seek" auto/minmax(0,280px) auto 1fr;gap:28px}}
+
+.msg{padding-block:40px;color:#d6ccb8}
+footer{border-top:1px solid var(--rule);padding-block:28px 40px;color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img src="/media/hero.jpg" alt="">
+  <div class="wrap">
+    <a class="home" href="/">Asli India Drive</a>
+    <h1>Soundtrack</h1>
+    <p class="lede">Every track you hear while driving. Each region of West Bengal has its own music for before dawn, morning, afternoon, evening and night, and the road has more for rain, traffic and a police chase.</p>
+    <div class="cta">
+      <button class="go" id="start" type="button" disabled><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg>Play from the start</button>
+      <a href="https://play.google.com/store/apps/details?id=com.gourab.asliindiadrive"><img src="/media/google-play-badge.png" alt="Get it on Google Play" width="646" height="250"></a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="list">
+  <noscript><p class="msg">The player needs JavaScript.</p></noscript>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy policy</a>
+  </div>
+</footer>
+
+<section class="bar" id="bar" aria-label="Player" hidden>
+  <div class="wrap">
+    <div class="now">
+      <img id="art" alt="">
+      <div aria-live="polite"><b id="title"></b><span id="where"></span></div>
+    </div>
+    <div class="keys">
+      <button id="shuffle" type="button" aria-pressed="false" aria-label="Shuffle" title="Shuffle"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5h-2V6.4l-4.3 4.3-1.4-1.4L17.6 5H16zM3 5h4.4l12.2 12.2V16H21v5h-5v-2h1.6L6.6 7H3zm7.7 9.7L6.4 19H3v-2h2.6l3.7-3.7z"/></svg></button>
+      <button id="prev" type="button" aria-label="Previous track" title="Previous"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3v16H5zM20 4v16L9 12z"/></svg></button>
+      <button id="play" type="button" aria-label="Play"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
+      <button id="next" type="button" aria-label="Next track" title="Next"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h3v16h-3zM4 4v16l11-8z"/></svg></button>
+    </div>
+    <div class="seek">
+      <span id="at">0:00</span>
+      <input id="seek" type="range" min="0" max="1" step="1" value="0" aria-label="Position in the track">
+      <span id="len">0:00</span>
+    </div>
+  </div>
+</section>
+<audio id="audio" preload="none"></audio>
+
+<script>
+const $ = id => document.getElementById(id);
+const audio = $("audio"), seek = $("seek");
+const PLAY = "M7 4v16l13-8z", PAUSE = "M6 4h4v16H6zM14 4h4v16h-4z";
+const clock = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+let tracks = [], order = [], current = -1, dragging = false;
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+function icon(path, size) {
+  const span = el("span", { className: "icon" });
+  span.innerHTML = `<svg width="${size}" height="${size}" viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>`;
+  return span;
+}
+
+function build(groups) {
+  for (const group of groups) {
+    const list = el("ol");
+    for (const track of group.tracks) {
+      const index = tracks.length;
+      const button = el("button", { type: "button", className: "track" },
+        icon(PLAY, 20),
+        el("span", {}, el("b", { textContent: track.title }), el("small", { textContent: track.when })),
+        el("time", { textContent: clock(track.seconds) }));
+      button.addEventListener("click", () => index === current ? toggle() : start(index));
+      tracks.push({ ...track, group: group.name, art: group.art, button });
+      list.append(el("li", {}, button));
+    }
+    const art = el("div", { className: "art" }, el("img", { src: group.art, alt: "", loading: "lazy" }));
+    $("list").append(el("section", { className: "group" }, art,
+      el("div", {}, el("h2", { textContent: group.name }), list)));
+  }
+  order = tracks.map((_, i) => i);
+  $("start").disabled = false;
+}
+
+// In shuffle the playing track goes first, so every other track is still ahead.
+function setShuffle(on) {
+  order = tracks.map((_, i) => i);
+  if (on) {
+    for (let i = order.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [order[i], order[j]] = [order[j], order[i]];
+    }
+    order = [current, ...order.filter(i => i !== current)];
+  }
+  $("shuffle").setAttribute("aria-pressed", on);
+}
+
+function start(index) {
+  current = index;
+  const track = tracks[index];
+  audio.src = track.src;
+  $("bar").hidden = false;
+  document.body.classList.add("playing-bar");
+  $("art").src = track.art;
+  $("title").textContent = track.title;
+  $("where").textContent = `${track.group}, ${track.when.toLowerCase()}`;
+  $("where").classList.remove("bad");
+  $("len").textContent = clock(track.seconds);
+  seek.max = track.seconds;
+  dragging = false;
+  showTime(0);
+  for (const t of tracks) t.button.removeAttribute("aria-current");
+  track.button.setAttribute("aria-current", "true");
+  if ("mediaSession" in navigator) {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: track.title, artist: track.group, album: "Asli India Drive",
+      artwork: [{ src: new URL(track.art, location.href).href, type: "image/webp" }]
+    });
+  }
+  resume();
+}
+
+function resume() {
+  // A quick skip aborts the track before it: only a refusal for the track still showing matters.
+  const src = audio.src;
+  audio.play().catch(error => { if (error.name !== "AbortError" && src === audio.src) failed(); });
+}
+function toggle() {
+  if (!audio.paused) { audio.pause(); return; }
+  if (audio.error) start(current); else resume();
+}
+function failed() {
+  $("where").textContent = "This track did not load. Check your connection and press play.";
+  $("where").classList.add("bad");
+  showState();
+}
+function step(by) {
+  const place = order.indexOf(current) + by;
+  start(order[(place + order.length) % order.length]);
+}
+function previous() {
+  if (audio.currentTime > 3) audio.currentTime = 0; else step(-1);
+}
+
+function showTime(s) {
+  $("at").textContent = clock(s);
+  seek.value = s;
+  seek.setAttribute("aria-valuetext", `${clock(s)} of ${$("len").textContent}`);
+}
+function showState() {
+  const playing = !audio.paused && !audio.error;
+  $("play").setAttribute("aria-label", playing ? "Pause" : "Play");
+  $("play").querySelector("path").setAttribute("d", playing ? PAUSE : PLAY);
+  tracks.forEach((t, i) => t.button.querySelector("path").setAttribute("d", playing && i === current ? PAUSE : PLAY));
+}
+
+audio.addEventListener("play", showState);
+audio.addEventListener("pause", showState);
+audio.addEventListener("error", failed);
+audio.addEventListener("timeupdate", () => { if (!dragging) showTime(audio.currentTime); });
+audio.addEventListener("ended", () => {
+  if (order.indexOf(current) < order.length - 1) step(1); else showState();
+});
+seek.addEventListener("input", () => { dragging = true; showTime(+seek.value); });
+seek.addEventListener("change", () => { audio.currentTime = +seek.value; dragging = false; });
+$("play").addEventListener("click", toggle);
+$("next").addEventListener("click", () => step(1));
+$("prev").addEventListener("click", previous);
+$("shuffle").addEventListener("click", () => setShuffle($("shuffle").getAttribute("aria-pressed") !== "true"));
+$("start").addEventListener("click", () => { setShuffle(false); start(0); });
+
+if ("mediaSession" in navigator) {
+  const media = navigator.mediaSession;
+  media.setActionHandler("play", resume);
+  media.setActionHandler("pause", () => audio.pause());
+  media.setActionHandler("nexttrack", () => step(1));
+  media.setActionHandler("previoustrack", previous);
+  media.setActionHandler("seekto", e => { audio.currentTime = e.seekTime; });
+}
+
+fetch("tracks.json")
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(build)
+  .catch(() => $("list").append(el("p", { className: "msg", textContent: "The track list did not load. Reload the page to try again." })));
+</script>
+</body>
+</html>
