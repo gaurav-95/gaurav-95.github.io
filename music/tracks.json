@@ -4,34 +4,22 @@
   "art": "/media/road-sundarban.webp",
   "tracks": [
    {
-    "title": "Tide Tables",
-    "when": "Before dawn",
-    "src": "audio/tide-tables.mp3",
-    "seconds": 130
+    "title": "Bakkhali",
+    "when": "Road Trip",
+    "src": "audio/bakkhali.mp3",
+    "seconds": 90
    },
    {
-    "title": "Salt Air",
-    "when": "Morning",
-    "src": "audio/salt-air.mp3",
-    "seconds": 124
+    "title": "Namkhana",
+    "when": "Road Trip",
+    "src": "audio/namkhana.mp3",
+    "seconds": 84
    },
    {
-    "title": "Ferry Lane",
-    "when": "Afternoon",
-    "src": "audio/ferry-lane.mp3",
-    "seconds": 129
-   },
-   {
-    "title": "Copper Water",
-    "when": "Evening",
-    "src": "audio/copper-water.mp3",
-    "seconds": 125
-   },
-   {
-    "title": "Jetty Lights",
-    "when": "Night",
-    "src": "audio/jetty-lights.mp3",
-    "seconds": 122
+    "title": "Kakdwip",
+    "when": "Road Trip",
+    "src": "audio/kakdwip.mp3",
+    "seconds": 90
    }
   ]
  },
@@ -40,34 +28,22 @@
   "art": "/media/road-kolkata.webp",
   "tracks": [
    {
-    "title": "Last Tram",
-    "when": "Before dawn",
-    "src": "audio/last-tram.mp3",
-    "seconds": 127
+    "title": "Diamond Harbour",
+    "when": "Road Trip",
+    "src": "audio/diamond-harbour.mp3",
+    "seconds": 90
    },
    {
-    "title": "Milk Tea",
-    "when": "Morning",
-    "src": "audio/milk-tea.mp3",
-    "seconds": 130
+    "title": "Kolkata",
+    "when": "Road Trip",
+    "src": "audio/kolkata.mp3",
+    "seconds": 85
    },
    {
-    "title": "Flyover Funk",
-    "when": "Afternoon",
-    "src": "audio/flyover-funk.mp3",
-    "seconds": 123
-   },
-   {
-    "title": "The Long Bridge",
-    "when": "Evening",
-    "src": "audio/the-long-bridge.mp3",
-    "seconds": 125
-   },
-   {
-    "title": "Neon Balcony",
-    "when": "Night",
-    "src": "audio/neon-balcony.mp3",
-    "seconds": 123
+    "title": "Singur",
+    "when": "Road Trip",
+    "src": "audio/singur.mp3",
+    "seconds": 90
    }
   ]
  },
@@ -76,34 +52,22 @@
   "art": "/media/road-rarh.webp",
   "tracks": [
    {
-    "title": "Lantern Fields",
-    "when": "Before dawn",
-    "src": "audio/lantern-fields.mp3",
-    "seconds": 115
+    "title": "Bardhaman",
+    "when": "Road Trip",
+    "src": "audio/bardhaman.mp3",
+    "seconds": 89
    },
    {
-    "title": "Paddy Gold",
-    "when": "Morning",
-    "src": "audio/paddy-gold.mp3",
-    "seconds": 128
+    "title": "Bolpur",
+    "when": "Road Trip",
+    "src": "audio/bolpur.mp3",
+    "seconds": 84
    },
    {
-    "title": "Kite String",
-    "when": "Afternoon",
-    "src": "audio/kite-string.mp3",
-    "seconds": 125
-   },
-   {
-    "title": "Brick Kiln Sky",
-    "when": "Evening",
-    "src": "audio/brick-kiln-sky.mp3",
-    "seconds": 117
-   },
-   {
-    "title": "Fairground Road",
-    "when": "Night",
-    "src": "audio/fairground-road.mp3",
-    "seconds": 123
+    "title": "Rampurhat",
+    "when": "Road Trip",
+    "src": "audio/rampurhat.mp3",
+    "seconds": 90
    }
   ]
  },
@@ -112,160 +76,70 @@
   "art": "/media/road-farakka.webp",
   "tracks": [
    {
-    "title": "River Span",
-    "when": "Before dawn",
-    "src": "audio/river-span.mp3",
-    "seconds": 127
+    "title": "Morgram",
+    "when": "Road Trip",
+    "src": "audio/morgram.mp3",
+    "seconds": 90
    },
    {
-    "title": "Mango Shade",
-    "when": "Morning",
-    "src": "audio/mango-shade.mp3",
-    "seconds": 120
+    "title": "Farakka",
+    "when": "Road Trip",
+    "src": "audio/farakka.mp3",
+    "seconds": 75
    },
    {
-    "title": "Orchard Run",
-    "when": "Afternoon",
-    "src": "audio/orchard-run.mp3",
-    "seconds": 130
-   },
-   {
-    "title": "Silk Horizon",
-    "when": "Evening",
-    "src": "audio/silk-horizon.mp3",
-    "seconds": 126
-   },
-   {
-    "title": "Barrage Lights",
-    "when": "Night",
-    "src": "audio/barrage-lights.mp3",
-    "seconds": 130
+    "title": "Malda",
+    "when": "Road Trip",
+    "src": "audio/malda.mp3",
+    "seconds": 90
    }
   ]
  },
  {
-  "name": "Terai",
+  "name": "North Bengal",
   "art": "/media/road-terai.webp",
   "tracks": [
    {
-    "title": "Before Bagdogra",
-    "when": "Before dawn",
-    "src": "audio/before-bagdogra.mp3",
-    "seconds": 123
+    "title": "Raiganj",
+    "when": "Road Trip",
+    "src": "audio/raiganj.mp3",
+    "seconds": 90
    },
    {
-    "title": "Dew on Tea",
-    "when": "Morning",
-    "src": "audio/dew-on-tea.mp3",
-    "seconds": 119
+    "title": "Kishanganj",
+    "when": "Road Trip",
+    "src": "audio/kishanganj.mp3",
+    "seconds": 85
    },
    {
-    "title": "Pineapple Express",
-    "when": "Afternoon",
-    "src": "audio/pineapple-express.mp3",
-    "seconds": 123
-   },
-   {
-    "title": "Sal Forest",
-    "when": "Evening",
-    "src": "audio/sal-forest.mp3",
-    "seconds": 126
-   },
-   {
-    "title": "Siliguri Electric",
-    "when": "Night",
-    "src": "audio/siliguri-electric.mp3",
-    "seconds": 123
+    "title": "Islampur",
+    "when": "Road Trip",
+    "src": "audio/islampur.mp3",
+    "seconds": 90
    }
   ]
  },
  {
-  "name": "Darjeeling",
+  "name": "Siliguri to Darjeeling",
   "art": "/media/road-hills.webp",
   "tracks": [
    {
-    "title": "Cloud Line",
-    "when": "Before dawn",
-    "src": "audio/cloud-line.mp3",
-    "seconds": 133
+    "title": "Siliguri",
+    "when": "Road Trip",
+    "src": "audio/siliguri.mp3",
+    "seconds": 90
    },
    {
-    "title": "Tea Steam",
-    "when": "Morning",
-    "src": "audio/tea-steam.mp3",
-    "seconds": 120
+    "title": "Kurseong",
+    "when": "Road Trip",
+    "src": "audio/kurseong.mp3",
+    "seconds": 89
    },
    {
-    "title": "Hairpin Sun",
-    "when": "Afternoon",
-    "src": "audio/hairpin-sun.mp3",
-    "seconds": 127
-   },
-   {
-    "title": "Above the Pines",
-    "when": "Evening",
-    "src": "audio/above-the-pines.mp3",
-    "seconds": 128
-   },
-   {
-    "title": "Hill Station Social",
-    "when": "Night",
-    "src": "audio/hill-station-social.mp3",
-    "seconds": 127
-   }
-  ]
- },
- {
-  "name": "Anywhere on the road",
-  "art": "/media/road-forever.webp",
-  "tracks": [
-   {
-    "title": "First Ferry",
-    "when": "Daytime",
-    "src": "audio/first-ferry.mp3",
-    "seconds": 147
-   },
-   {
-    "title": "Open Stretch",
-    "when": "Fast road",
-    "src": "audio/open-stretch.mp3",
-    "seconds": 134
-   },
-   {
-    "title": "Green Signal",
-    "when": "Traffic",
-    "src": "audio/green-signal.mp3",
-    "seconds": 140
-   },
-   {
-    "title": "Monsoon Glass",
-    "when": "Rain",
-    "src": "audio/monsoon-glass.mp3",
-    "seconds": 139
-   },
-   {
-    "title": "Westbound",
-    "when": "Sunset",
-    "src": "audio/westbound.mp3",
-    "seconds": 141
-   },
-   {
-    "title": "Park Street",
-    "when": "Night",
-    "src": "audio/park-street.mp3",
-    "seconds": 140
-   },
-   {
-    "title": "Blue Hour",
-    "when": "Fog",
-    "src": "audio/blue-hour.mp3",
-    "seconds": 141
-   },
-   {
-    "title": "Red Mirrors",
-    "when": "Police chase",
-    "src": "audio/red-mirrors.mp3",
-    "seconds": 143
+    "title": "Darjeeling",
+    "when": "Road Trip",
+    "src": "audio/darjeeling.mp3",
+    "seconds": 90
    }
   ]
  },
@@ -274,16 +148,10 @@
   "art": "/media/mode-todu.webp",
   "tracks": [
    {
-    "title": "Loose Nuts",
+    "title": "Todu Fodu",
     "when": "Smashing",
-    "src": "audio/loose-nuts.mp3",
-    "seconds": 40
-   },
-   {
-    "title": "Wrong Turn",
-    "when": "Long combo",
-    "src": "audio/wrong-turn.mp3",
-    "seconds": 40
+    "src": "audio/todu-fodu.mp3",
+    "seconds": 119
    }
   ]
  },
@@ -295,19 +163,19 @@
     "title": "Race: Kolkata",
     "when": "Course 1",
     "src": "audio/race-kolkata.mp3",
-    "seconds": 47
+    "seconds": 180
    },
    {
     "title": "Race: Farakka",
     "when": "Course 2",
     "src": "audio/race-farakka.mp3",
-    "seconds": 48
+    "seconds": 175
    },
    {
     "title": "Race: Terai",
     "when": "Course 3",
     "src": "audio/race-terai.mp3",
-    "seconds": 47
+    "seconds": 120
    }
   ]
  }

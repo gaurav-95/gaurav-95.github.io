@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Soundtrack | Asli India Drive</title>
-<meta name="description" content="The music of Asli India Drive: 43 tracks from the Sundarbans to Darjeeling, before dawn to late night.">
+<meta name="description" content="The music of Asli India Drive: 22 tracks from Bakkhali to Darjeeling, including Todu Fodu and Race.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Asli India Drive">
 <meta property="og:title" content="Asli India Drive: the soundtrack">
-<meta property="og:description" content="43 tracks from the Sundarbans to Darjeeling, before dawn to late night.">
+<meta property="og:description" content="22 tracks from Bakkhali to Darjeeling, including Todu Fodu and Race.">
 <meta property="og:url" content="https://gaurav-95.github.io/music/">
 <meta property="og:image" content="https://gaurav-95.github.io/media/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -99,7 +99,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px}
   <div class="wrap">
     <a class="home" href="/">Asli India Drive</a>
     <h1>Soundtrack</h1>
-    <p class="lede">Every track you hear while driving. Each region of West Bengal has its own music for before dawn, morning, afternoon, evening and night, and the road has more for rain, traffic and a police chase.</p>
+    <p class="lede">Drive from Bakkhali to Darjeeling in 18 tracks, one for each stop along the way. Then hear the original Todu Fodu theme and all three Race tracks.</p>
     <div class="cta">
       <button class="go" id="start" type="button" disabled><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v18l15-9z"/></svg>Play from the start</button>
       <a href="https://play.google.com/store/apps/details?id=com.gourab.asliindiadrive"><img src="/media/google-play-badge.png" alt="Get it on Google Play" width="646" height="250"></a>
@@ -274,7 +274,7 @@ if ("mediaSession" in navigator) {
   media.setActionHandler("seekto", e => { audio.currentTime = e.seekTime; });
 }
 
-fetch("tracks.json")
+fetch("tracks.json?v=110")
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(build)
   .catch(() => $("list").append(el("p", { className: "msg", textContent: "The track list did not load. Reload the page to try again." })));
