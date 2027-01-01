@@ -115,7 +115,7 @@
     "title": "River Span",
     "when": "Before dawn",
     "src": "audio/river-span.mp3",
-    "seconds": 124
+    "seconds": 127
    },
    {
     "title": "Mango Shade",
@@ -127,7 +127,7 @@
     "title": "Orchard Run",
     "when": "Afternoon",
     "src": "audio/orchard-run.mp3",
-    "seconds": 124
+    "seconds": 130
    },
    {
     "title": "Silk Horizon",
@@ -139,7 +139,7 @@
     "title": "Barrage Lights",
     "when": "Night",
     "src": "audio/barrage-lights.mp3",
-    "seconds": 129
+    "seconds": 130
    }
   ]
  },
@@ -157,13 +157,13 @@
     "title": "Dew on Tea",
     "when": "Morning",
     "src": "audio/dew-on-tea.mp3",
-    "seconds": 132
+    "seconds": 119
    },
    {
     "title": "Pineapple Express",
     "when": "Afternoon",
     "src": "audio/pineapple-express.mp3",
-    "seconds": 121
+    "seconds": 123
    },
    {
     "title": "Sal Forest",
@@ -199,13 +199,13 @@
     "title": "Hairpin Sun",
     "when": "Afternoon",
     "src": "audio/hairpin-sun.mp3",
-    "seconds": 132
+    "seconds": 127
    },
    {
     "title": "Above the Pines",
     "when": "Evening",
     "src": "audio/above-the-pines.mp3",
-    "seconds": 122
+    "seconds": 128
    },
    {
     "title": "Hill Station Social",
@@ -247,7 +247,7 @@
     "title": "Westbound",
     "when": "Sunset",
     "src": "audio/westbound.mp3",
-    "seconds": 147
+    "seconds": 141
    },
    {
     "title": "Park Street",
@@ -265,7 +265,7 @@
     "title": "Red Mirrors",
     "when": "Police chase",
     "src": "audio/red-mirrors.mp3",
-    "seconds": 144
+    "seconds": 143
    }
   ]
  },
